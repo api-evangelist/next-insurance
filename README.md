@@ -72,43 +72,126 @@ ERGO NEXT Insurance (formerly NEXT Insurance) is a Palo Alto, California technol
 
 Everything profiled for ERGO NEXT Insurance is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/next-insurance/](https://apis.io/providers/next-insurance/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (56)
 
 - [ERGO NEXT Insurance GraphQL](https://apis.io/apis/next-insurance/graphql/) — Conceptual GraphQL schema for the ERGO NEXT Insurance (formerly NEXT Insurance) NEXT Connect embedded insurance platform.
+- [ERGO NEXT Insurance Addresses API](https://apis.io/apis/next-insurance/next-insurance-addresses-api/) — The Addresses API from ERGO NEXT Insurance, for addresses.
+- [ERGO NEXT Insurance Agencies API](https://apis.io/apis/next-insurance/next-insurance-agencies-api/) — The Agencies API from ERGO NEXT Insurance, for agencies.
+- [ERGO NEXT Insurance Bank Accounts API](https://apis.io/apis/next-insurance/next-insurance-bank-accounts-api/) — The Bank Accounts API from ERGO NEXT Insurance, for bank accounts.
+- [ERGO NEXT Insurance Benefits API](https://apis.io/apis/next-insurance/next-insurance-benefits-api/) — The Benefits API from ERGO NEXT Insurance, for benefits.
+- [ERGO NEXT Insurance Communications API](https://apis.io/apis/next-insurance/next-insurance-communications-api/) — The Communications API from ERGO NEXT Insurance, for communications.
+- [ERGO NEXT Insurance Companies API](https://apis.io/apis/next-insurance/next-insurance-companies-api/) — The Companies API from ERGO NEXT Insurance, for companies.
+- [ERGO NEXT Insurance Company Benefits API](https://apis.io/apis/next-insurance/next-insurance-company-benefits-api/) — The Company Benefits API from ERGO NEXT Insurance, for company benefits.
+- [ERGO NEXT Insurance Company Groups API](https://apis.io/apis/next-insurance/next-insurance-company-groups-api/) — The Company Groups API from ERGO NEXT Insurance, for company groups.
+- [ERGO NEXT Insurance Company Provided Documents API](https://apis.io/apis/next-insurance/next-insurance-company-provided-documents-api/) — The Company Provided Documents API from ERGO NEXT Insurance, for company provided documents.
+- [ERGO NEXT Insurance Company Tax Elections API](https://apis.io/apis/next-insurance/next-insurance-company-tax-elections-api/) — The Company Tax Elections API from ERGO NEXT Insurance, for company tax elections.
+- [ERGO NEXT Insurance Company Tax Params API](https://apis.io/apis/next-insurance/next-insurance-company-tax-params-api/) — The Company Tax Params API from ERGO NEXT Insurance, for company tax params.
+- [ERGO NEXT Insurance Contractor Payments API](https://apis.io/apis/next-insurance/next-insurance-contractor-payments-api/) — The Contractor Payments API from ERGO NEXT Insurance, for contractor payments.
+- [ERGO NEXT Insurance Contractor Tax Statements API](https://apis.io/apis/next-insurance/next-insurance-contractor-tax-statements-api/) — The Contractor Tax Statements API from ERGO NEXT Insurance, for contractor tax statements.
+- [ERGO NEXT Insurance Contractors API](https://apis.io/apis/next-insurance/next-insurance-contractors-api/) — The Contractors API from ERGO NEXT Insurance, for contractors.
+- [ERGO NEXT Insurance Corrections API](https://apis.io/apis/next-insurance/next-insurance-corrections-api/) — The Corrections API from ERGO NEXT Insurance, for corrections.
+- [ERGO NEXT Insurance Documents API](https://apis.io/apis/next-insurance/next-insurance-documents-api/) — The Documents API from ERGO NEXT Insurance, for documents.
+- [ERGO NEXT Insurance Earning Codes API](https://apis.io/apis/next-insurance/next-insurance-earning-codes-api/) — The Earning Codes API from ERGO NEXT Insurance, for earning codes.
+- [ERGO NEXT Insurance Earning Rates API](https://apis.io/apis/next-insurance/next-insurance-earning-rates-api/) — The Earning Rates API from ERGO NEXT Insurance, for earning rates.
+- [ERGO NEXT Insurance Employee Tax Elections API](https://apis.io/apis/next-insurance/next-insurance-employee-tax-elections-api/) — The Employee Tax Elections API from ERGO NEXT Insurance, for employee tax elections.
+- [ERGO NEXT Insurance Employee Tax Params API](https://apis.io/apis/next-insurance/next-insurance-employee-tax-params-api/) — The Employee Tax Params API from ERGO NEXT Insurance, for employee tax params.
+- [ERGO NEXT Insurance Employee Tax Statement Overrides API](https://apis.io/apis/next-insurance/next-insurance-employee-tax-statement-overrides-api/) — The Employee Tax Statement Overrides API from ERGO NEXT Insurance, for employee tax statement overrides.
+- [ERGO NEXT Insurance Employee Tax Statements API](https://apis.io/apis/next-insurance/next-insurance-employee-tax-statements-api/) — The Employee Tax Statements API from ERGO NEXT Insurance, for employee tax statements.
+- [ERGO NEXT Insurance Employees API](https://apis.io/apis/next-insurance/next-insurance-employees-api/) — The Employees API from ERGO NEXT Insurance, for employees.
+- [ERGO NEXT Insurance Event Types API](https://apis.io/apis/next-insurance/next-insurance-event-types-api/) — The Event Types API from ERGO NEXT Insurance, for event types.
+- [ERGO NEXT Insurance External Payrolls API](https://apis.io/apis/next-insurance/next-insurance-external-payrolls-api/) — The External Payrolls API from ERGO NEXT Insurance, for external payrolls.
+- [ERGO NEXT Insurance Filings API](https://apis.io/apis/next-insurance/next-insurance-filings-api/) — The Filings API from ERGO NEXT Insurance, for filings.
+- [ERGO NEXT Insurance Forms API](https://apis.io/apis/next-insurance/next-insurance-forms-api/) — The Forms API from ERGO NEXT Insurance, for forms.
+- [ERGO NEXT Insurance Fulfillments API](https://apis.io/apis/next-insurance/next-insurance-fulfillments-api/) — The Fulfillments API from ERGO NEXT Insurance, for fulfillments.
+- [ERGO NEXT Insurance Integrations API](https://apis.io/apis/next-insurance/next-insurance-integrations-api/) — The Integrations API from ERGO NEXT Insurance, for integrations.
+- [ERGO NEXT Insurance Logs API](https://apis.io/apis/next-insurance/next-insurance-logs-api/) — The Logs API from ERGO NEXT Insurance, for logs.
+- [ERGO NEXT Insurance Mailing Attempts API](https://apis.io/apis/next-insurance/next-insurance-mailing-attempts-api/) — The Mailing Attempts API from ERGO NEXT Insurance, for mailing attempts.
+- [ERGO NEXT Insurance Net Pay Splits API](https://apis.io/apis/next-insurance/next-insurance-net-pay-splits-api/) — The Net Pay Splits API from ERGO NEXT Insurance, for net pay splits.
+- [ERGO NEXT Insurance Notifications API](https://apis.io/apis/next-insurance/next-insurance-notifications-api/) — The Notifications API from ERGO NEXT Insurance, for notifications.
+- [ERGO NEXT Insurance Pay Schedules API](https://apis.io/apis/next-insurance/next-insurance-pay-schedules-api/) — The Pay Schedules API from ERGO NEXT Insurance, for pay schedules.
+- [ERGO NEXT Insurance Payment Attempts API](https://apis.io/apis/next-insurance/next-insurance-payment-attempts-api/) — The Payment Attempts API from ERGO NEXT Insurance, for payment attempts.
+- [ERGO NEXT Insurance Payments API](https://apis.io/apis/next-insurance/next-insurance-payments-api/) — The Payments API from ERGO NEXT Insurance, for payments.
+- [ERGO NEXT Insurance Payroll Items API](https://apis.io/apis/next-insurance/next-insurance-payroll-items-api/) — The Payroll Items API from ERGO NEXT Insurance, for payroll items.
+- [ERGO NEXT Insurance Payrolls API](https://apis.io/apis/next-insurance/next-insurance-payrolls-api/) — The Payrolls API from ERGO NEXT Insurance, for payrolls.
+- [ERGO NEXT Insurance Post Tax Deductions API](https://apis.io/apis/next-insurance/next-insurance-post-tax-deductions-api/) — The Post Tax Deductions API from ERGO NEXT Insurance, for post tax deductions.
+- [ERGO NEXT Insurance Report Runs API](https://apis.io/apis/next-insurance/next-insurance-report-runs-api/) — The Report Runs API from ERGO NEXT Insurance, for report runs.
+- [ERGO NEXT Insurance Requirements API](https://apis.io/apis/next-insurance/next-insurance-requirements-api/) — The Requirements API from ERGO NEXT Insurance, for requirements.
+- [ERGO NEXT Insurance Scopes API](https://apis.io/apis/next-insurance/next-insurance-scopes-api/) — The Scopes API from ERGO NEXT Insurance, for scopes.
+- [ERGO NEXT Insurance Setups API](https://apis.io/apis/next-insurance/next-insurance-setups-api/) — The Setups API from ERGO NEXT Insurance, for setups.
+- [ERGO NEXT Insurance Tax Packages API](https://apis.io/apis/next-insurance/next-insurance-tax-packages-api/) — The Tax Packages API from ERGO NEXT Insurance, for tax packages.
+- [ERGO NEXT Insurance Taxes API](https://apis.io/apis/next-insurance/next-insurance-taxes-api/) — The Taxes API from ERGO NEXT Insurance, for taxes.
+- [ERGO NEXT Insurance Time Off Balances API](https://apis.io/apis/next-insurance/next-insurance-time-off-balances-api/) — The Time Off Balances API from ERGO NEXT Insurance, for time off balances.
+- [ERGO NEXT Insurance Time Off Enrollments API](https://apis.io/apis/next-insurance/next-insurance-time-off-enrollments-api/) — The Time Off Enrollments API from ERGO NEXT Insurance, for time off enrollments.
+- [ERGO NEXT Insurance Time Off Entries API](https://apis.io/apis/next-insurance/next-insurance-time-off-entries-api/) — The Time Off Entries API from ERGO NEXT Insurance, for time off entries.
+- [ERGO NEXT Insurance Time Off Policies API](https://apis.io/apis/next-insurance/next-insurance-time-off-policies-api/) — The Time Off Policies API from ERGO NEXT Insurance, for time off policies.
+- [ERGO NEXT Insurance Tokens API](https://apis.io/apis/next-insurance/next-insurance-tokens-api/) — The Tokens API from ERGO NEXT Insurance, for tokens.
+- [ERGO NEXT Insurance Usage API](https://apis.io/apis/next-insurance/next-insurance-usage-api/) — The Usage API from ERGO NEXT Insurance, for usage.
+- [ERGO NEXT Insurance Users API](https://apis.io/apis/next-insurance/next-insurance-users-api/) — The Users API from ERGO NEXT Insurance, for users.
+- [ERGO NEXT Insurance Webhook Configs API](https://apis.io/apis/next-insurance/next-insurance-webhook-configs-api/) — The Webhook Configs API from ERGO NEXT Insurance, for webhook configs.
+- [ERGO NEXT Insurance Webhook Deliveries API](https://apis.io/apis/next-insurance/next-insurance-webhook-deliveries-api/) — The Webhook Deliveries API from ERGO NEXT Insurance, for webhook deliveries.
+- [ERGO NEXT Insurance Workplaces API](https://apis.io/apis/next-insurance/next-insurance-workplaces-api/) — The Workplaces API from ERGO NEXT Insurance, for workplaces.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### AsyncAPI (1)
 
-GraphQL schemas.
+Event-driven and webhook contracts.
 
-- [Moved to /providers/next-insurance/](https://apis.io/graphqls/next-insurance/next-insurance-graphql/)
+- [Next Insurance Webhooks](https://apis.io/asyncapis/next-insurance/next-insurance-webhooks/)
 
-#### Security (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ERGO NEXT Insurance Agentic Access](https://apis.io/agentic-access/next-insurance/next-insurance-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Next Insurance Context](https://apis.io/jsonld/next-insurance/next-insurance-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ERGO NEXT Insurance API Rules](https://apis.io/rules/next-insurance/next-insurance-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Next Insurance Domain Security](https://apis.io/security/next-insurance/next-insurance-domain-security/)
+- [ERGO NEXT Insurance Authentication](https://apis.io/security/next-insurance/next-insurance-authentication/)
+- [ERGO NEXT Insurance Domain Security](https://apis.io/security/next-insurance/next-insurance-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [ERGO NEXT Insurance Rate Limits](https://apis.io/rate-limits/next-insurance/next-insurance-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.nextinsurance.com)
+- [Getting started](https://docs.checkhq.com/docs/employee-onboarding-api)
 - [Blog](https://www.nextinsurance.com/blog/)
+- [Terms of service](https://www.nextinsurance.com/terms-of-service/)
+- [Privacy policy](https://www.nextinsurance.com/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 5.3** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 5.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 49.1 |
+| Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 7.1 |
 | Access clarity | 0.0 |
 
@@ -135,8 +218,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.3** — Insurance
+**Regulatory alignment 0.0** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/next-insurance/](https://apis.io/providers/next-insurance/).
 
