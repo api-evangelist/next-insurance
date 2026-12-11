@@ -147,6 +147,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [ERGO NEXT Insurance Agentic Access](https://apis.io/agentic-access/next-insurance/next-insurance-agentic-access/)
 
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [CompanyGroup](https://apis.io/schemas/next-insurance/next-insurance-company-group/)
+- [EarningRate](https://apis.io/schemas/next-insurance/next-insurance-earning-rate/)
+- [Log](https://apis.io/schemas/next-insurance/next-insurance-log/)
+- [MailingAttempt](https://apis.io/schemas/next-insurance/next-insurance-mailing-attempt/)
+- [Scope](https://apis.io/schemas/next-insurance/next-insurance-scope/)
+- [TimeOffBalance](https://apis.io/schemas/next-insurance/next-insurance-time-off-balance/)
+- [TimeOffEnrollment](https://apis.io/schemas/next-insurance/next-insurance-time-off-enrollment/)
+- [TimeOffEntry](https://apis.io/schemas/next-insurance/next-insurance-time-off-entry/)
+- [TimeOffPolicy](https://apis.io/schemas/next-insurance/next-insurance-time-off-policy/)
+- [Token](https://apis.io/schemas/next-insurance/next-insurance-token/)
+- [TokenEntity](https://apis.io/schemas/next-insurance/next-insurance-token-entity/)
+- [User](https://apis.io/schemas/next-insurance/next-insurance-user/)
+
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
